@@ -1,4 +1,4 @@
-# GIG Knowledge Base
+## GIG Knowledge Base
 [Organizer Wiki]  
 [Public Wiki]
 
