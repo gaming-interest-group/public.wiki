@@ -1,6 +1,6 @@
 Organizers and attendees are encouraged to bring refreshments to any social meet-up. 
 
-##Guidelines
+## Guidelines
 * Napkins, towels, flatware and plates/bowls are normally already handled by Organizers
 * Items that require refrigeration - especially frozen items - should be cleared with an organizer prior to the meet-up to ensure there is somewhere safe and convenient to store it for the duration
 * Aside from items you brought to your spot or seat, you should assume food and drinks around seating areas belong to someone else and refrain from claiming them. Of course, if the item in question is a bowl of things, it doesn't hurt to ask if it was set out for everyone
